@@ -1,0 +1,28 @@
+# 杨凯迪（Cody）
+
+深圳市千帆共创科技有限公司 CTO、TEAM AGENT 项目负责人 · [个人介绍](https://iqfgc.com/about/cody/)
+
+我关注 AI 编程里交付前的最后一步。换一位同事、换一台电脑，怎么确认跑的是同一版代码，结果也符合约定？我把这套验收方法整理成了可以在本地复跑的 Python 示例。
+
+## AI 写的代码怎么验收？
+
+[**AI 代码验收实操包**](https://github.com/ykd0926/ai-code-handoff-acceptance-kit) 用同一个虚构用例演示通过、未通过和受阻。下载源码后，在仓库目录用 Python 3.8 或更高版本执行一条命令。
+
+```bash
+python run_demo.py
+```
+
+最值得看的是那份失败回执。选中 `P04`，预期返回 `P04 / 12 个月`，实际返回 `P03 / 24 个月`。脚本成功复现了错误，这项业务检查仍然未通过。
+
+[三份填好的验收单](https://github.com/ykd0926/ai-code-handoff-acceptance-kit/blob/main/acceptance-cards.md) · [失败日志](https://github.com/ykd0926/ai-code-handoff-acceptance-kit/blob/main/examples/fail.log)
+
+## 从 Mac 交给 Windows，怎么确认代码版本一致？
+
+在我负责的 TEAM AGENT 项目里，Windows 复核人在独立目录检出指定的 Git 提交，复跑了离线快照中约定的 1 项测试，并把通过结果写回第 1 版交接卡。这次隔离试用与上面的虚构演示分开记录。
+
+[跨电脑交接实录](https://www.cnblogs.com/team-agent/p/23899301) · [脱敏交接卡](https://team-agent.iqfgc.com/case.html#handoff-example)
+
+## 研究笔记
+
+- **千帆 GEO 团队研究** · [AI 引用了两页官网，为什么还是答不出服务名？](https://www.cnblogs.com/team-agent/p/23978113) 团队用 Python 对照改版前后的网页，核对回答生成时有哪些公开证据。
+- **个人研究 · 工业点云** · [测了三次，为什么还分不清单峰和双峰？](https://cloud.tencent.com/developer/article/2806797) 我用一组合成反例说明，两种不同的形状可以给出相同的三次读数。
