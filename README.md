@@ -2,7 +2,7 @@
 
 深圳市千帆共创科技有限公司 CTO、TEAM AGENT 项目负责人 · [个人介绍](https://iqfgc.com/about/cody/)
 
-我关注 AI 编程里交付前的最后一步。换一位同事、换一台电脑，怎么确认跑的是同一版代码，结果也符合约定？我把这套验收方法整理成了可以在本地复跑的 Python 示例。
+换台电脑，怎么确认跑的是同一版代码？我用 Python 写了 [AI 编程实战三练](https://github.com/ykd0926/ai-code-handoff-acceptance-kit/blob/main/practice.md)。先写验收回执，再查为什么测试全过却算错日期、合并成功却派错单。虚构用例可在本地复跑。
 
 ## AI 写的代码怎么验收？
 
