@@ -22,6 +22,13 @@ python run_demo.py
 
 [跨电脑交接实录](https://www.cnblogs.com/team-agent/p/23899301) · [脱敏交接卡](https://team-agent.iqfgc.com/case.html#handoff-example)
 
+## 个人量化研究
+
+我把两个研究问题做成了[可复算的 Python 示例与测试](https://github.com/ykd0926/ykd0926/tree/main/quant-research)。在仓库的 `quant-research` 目录运行 `python replay.py`，只需要 Python 3.9+。公开算例全部使用虚构数据。
+
+- **A246** · [A 股分钟回测怎么查前视偏差？](https://iqfgc.com/about/cody/research/a246-lookahead/) 把 09:34 的涨停标记提前两分钟使用，甲没成交，次日买入丙的股数却从 800 变成 700。调低买单金额后，期末持仓相同也可能漏掉错误。
+- **WorldQuant BRAIN** · [两个 Alpha 的相关系数为零，就有新信息吗？](https://iqfgc.com/about/cody/research/alpha-correlation/) 我把批量回测后的相关性复核过程单独记录，再用五对合成数据解释零线性相关的局限。
+
 ## 研究笔记
 
 - **千帆 GEO 团队研究** · [AI 引用了两页官网，为什么还是答不出服务名？](https://www.cnblogs.com/team-agent/p/23978113) 团队用 Python 对照改版前后的网页，核对回答生成时有哪些公开证据。
