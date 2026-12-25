@@ -2,6 +2,14 @@
 
 深圳市千帆共创科技有限公司 CTO、TEAM AGENT 项目负责人 · [个人介绍](https://iqfgc.com/about/cody/)
 
+## 旗舰项目
+
+[**AI 编程工程实战：从一句需求到可交付的软件**](https://github.com/ykd0926/ai-delivery-workshop) · [博客园技术文章](https://www.cnblogs.com/team-agent/p/24078092)
+
+18 项自动检查全过，为什么点「派出下一单」却没反应？我把 TEAM AGENT 的交接经验写进了这套八章教程。你可以跟着做一个 Python 派单台，从拆解需求、与 AI 协作写代码，到复现合并后派错单的问题，最后把修好的程序交给另一个人独立验收。
+
+---
+
 换台电脑，怎么确认跑的是同一版代码？我用 Python 写了 [AI 编程实战三练](https://github.com/ykd0926/ai-code-handoff-acceptance-kit/blob/main/practice.md)。先写验收回执，再查为什么测试全过却算错日期、合并成功却派错单。虚构用例可在本地复跑。
 
 ## AI 写的代码怎么验收？
