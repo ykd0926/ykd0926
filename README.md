@@ -2,6 +2,23 @@
 
 深圳市千帆共创科技有限公司 CTO、TEAM AGENT 项目负责人 · [个人介绍](https://iqfgc.com/about/cody/)
 
+## 工业 RSI 与 GEO-RSI
+
+**个人署名文章** · [AI 会不会越优化越错？我在工业点云和 AI 搜索中遇到的同一个难题](https://www.cnblogs.com/team-agent/p/24084033)
+
+### 工业 RSI · 个人研究
+
+我负责工业点云重建的研究路线和算法评价。在限定的合成模型中，这项研究给出了**第三个测点允许漂移的精确边界**。固定前两个测点后，一旦漂移上限达到临界值，即使看完前两次读数再选第三个点，也无法保证分清单峰和双峰。
+
+[测了三次，为什么还分不清单峰和双峰？](https://cloud.tencent.com/developer/article/2806797) · [反例图解与复算](https://iqfgc.com/about/cody/research/rsi-three-readings/)
+
+### GEO-RSI · 千帆 GEO 团队研究
+
+作为千帆 GEO 产品负责人，我和团队研究如何判断哪处改动影响了 AI 的引用。在我们构造的两个离线合成情形中，**四组对照结果逐项相同**。换一组页面后，同一句改动却只在其中一种情形下让引文通过核验。
+
+- 团队实测 · [AI 引用了两页官网，为什么还是答不出服务名？](https://www.cnblogs.com/team-agent/p/23978113)
+- 机构署名报告 · [中文生成式 AI 搜索中的品牌推荐与引用关系研究](https://doi.org/10.5281/zenodo.25471936)。这份报告由深圳市千帆共创科技有限公司署名，分析了 DeepSeek、腾讯元宝和 Kimi 的 36 份回答。
+
 ## 旗舰项目
 
 [**AI 编程工程实战：从一句需求到可交付的软件**](https://github.com/ykd0926/ai-delivery-workshop) · [博客园技术文章](https://www.cnblogs.com/team-agent/p/24078092)
@@ -38,8 +55,3 @@ python run_demo.py
 
 - **A246** · [A 股分钟回测怎么查前视偏差？](https://iqfgc.com/about/cody/research/a246-lookahead/) 把 09:34 的涨停标记提前两分钟使用，甲没成交，次日买入丙的股数却从 800 变成 700。调低买单金额后，期末持仓相同也可能漏掉错误。
 - **WorldQuant BRAIN** · [两个 Alpha 的相关系数为零，就有新信息吗？](https://iqfgc.com/about/cody/research/alpha-correlation/) 我把批量回测后的相关性复核过程单独记录，再用五对合成数据解释零线性相关的局限。
-
-## 研究笔记
-
-- **千帆 GEO 团队研究** · [AI 引用了两页官网，为什么还是答不出服务名？](https://www.cnblogs.com/team-agent/p/23978113) 团队用 Python 对照改版前后的网页，核对回答生成时有哪些公开证据。
-- **个人研究 · 工业点云** · [测了三次，为什么还分不清单峰和双峰？](https://cloud.tencent.com/developer/article/2806797) 我用一组合成反例说明，两种不同的形状可以给出相同的三次读数。
