@@ -8,6 +8,8 @@
 
 18 项自动检查全过，为什么点「派出下一单」却没反应？我把 TEAM AGENT 的交接经验写进了这套八章教程。你可以跟着做一个 Python 派单台，从拆解需求、与 AI 协作写代码，到复现合并后派错单的问题，最后把修好的程序交给另一个人独立验收。
 
+**Playwright 浏览器验收** · [AI 编程实战：18 项测试全部通过，为什么软件还是不能用？](https://www.cnblogs.com/team-agent/p/24083160)
+
 ---
 
 换台电脑，怎么确认跑的是同一版代码？我用 Python 写了 [AI 编程实战三练](https://github.com/ykd0926/ai-code-handoff-acceptance-kit/blob/main/practice.md)。先写验收回执，再查为什么测试全过却算错日期、合并成功却派错单。虚构用例可在本地复跑。
