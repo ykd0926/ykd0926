@@ -10,12 +10,15 @@
 
 我负责工业点云重建的研究路线和算法评价。在限定的合成模型中，这项研究给出了**第三个测点允许漂移的精确边界**。固定前两个测点后，一旦漂移上限达到临界值，即使看完前两次读数再选第三个点，也无法保证分清单峰和双峰。
 
+**交互案例** · [三次读数，能看出有几座峰吗？](https://iqfgc.com/about/cody/#industrial-case)
+
 [测了三次，为什么还分不清单峰和双峰？](https://cloud.tencent.com/developer/article/2806797) · [反例图解与复算](https://iqfgc.com/about/cody/research/rsi-three-readings/)
 
 ### GEO-RSI · 千帆 GEO 团队研究
 
 作为千帆 GEO 产品负责人，我和团队研究如何判断哪处改动影响了 AI 的引用。在我们构造的两个离线合成情形中，**四组对照结果逐项相同**。换一组页面后，同一句改动却只在其中一种情形下让引文通过核验。
 
+- 团队交互案例 · [AI 引用了新句子，功劳就归它吗？](https://iqfgc.com/about/cody/#geo-case)
 - 团队实测 · [AI 引用了两页官网，为什么还是答不出服务名？](https://www.cnblogs.com/team-agent/p/23978113)
 - 机构署名报告 · [中文生成式 AI 搜索中的品牌推荐与引用关系研究](https://doi.org/10.5281/zenodo.25471936)。这份报告由深圳市千帆共创科技有限公司署名，分析了 DeepSeek、腾讯元宝和 Kimi 的 36 份回答。
 
