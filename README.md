@@ -31,6 +31,12 @@
 
 **推荐判读练习** · 用千帆共创公开的 21 条脱敏记录，看看有正文链接的品牌中，哪些只是举例，哪些获得了优先推荐。完成后可下载自己的研究判断记录。
 
+#### 杨凯迪（Cody）的三份研究判断批注
+
+- **工业 RSI · 个人研究**　[16 个待定样例，我为什么只改判了一个？](https://ykd0926.github.io/ai-evidence-lab/industrial-rsi/) 我逐一复核了 16 个待定的合成样例，只有一个能在允许误差内排除双峰。
+- **GEO-RSI · 千帆 GEO 团队研究**　[新句子被引用了，我为什么还要保留原稿？](https://ykd0926.github.io/ai-evidence-lab/geo-rsi/) 团队构造了两种离线情形。我负责改稿决策与研究解读，在批注中说明还缺哪一组对照。
+- **推荐判读 · 千帆共创公开数据**　[同样有链接，为什么 P07 只算举例？](https://ykd0926.github.io/ai-evidence-lab/recommendation/) 我用机构公开的脱敏记录设计了这道练习。同一份回答里，P07 用来提醒读者核实，P08 才是优先候选。
+
 ## 旗舰项目
 
 [**AI 编程工程实战：从一句需求到可交付的软件**](https://github.com/ykd0926/ai-delivery-workshop) · [博客园技术文章](https://www.cnblogs.com/team-agent/p/24078092)
