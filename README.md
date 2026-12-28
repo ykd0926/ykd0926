@@ -16,6 +16,11 @@
 
 [测了三次，为什么还分不清单峰和双峰？](https://cloud.tencent.com/developer/article/2806797) · [反例图解与复算](https://iqfgc.com/about/cody/research/rsi-three-readings/)
 
+**点云补全验收 · 杨凯迪（Cody）**<br>
+我用这对合成曲面设计了一张验收单，先检查补全会不会凭空添峰。两份结果都能解释三次读数，左峰是否存在仍待定，暂缓自动补峰。
+
+[博客园 · 点云补全怎么验收？两份结果都对上了读数，我能签哪一项？](https://www.cnblogs.com/team-agent/p/24102829) · [填写点云补全验收单](https://ykd0926.github.io/ai-evidence-lab/industrial-rsi/acceptance/)
+
 ### GEO-RSI · 千帆 GEO 团队研究
 
 我负责改稿决策与研究解读。三页一起改过，AI 引用了其中一句新文案。我决定**保留原稿，把这句话单列为待验证项**。
