@@ -21,6 +21,11 @@
 
 [博客园 · 点云补全怎么验收？两份结果都对上了读数，我能签哪一项？](https://www.cnblogs.com/team-agent/p/24102829) · [填写点云补全验收单](https://ykd0926.github.io/ai-evidence-lab/industrial-rsi/acceptance/)
 
+**[实战教程 · 工业点云重建实战：从两份候选结果到一张验收单](https://ykd0926.github.io/ai-evidence-lab/industrial-rsi/tutorial/)**
+
+**杨凯迪（Cody） · 工业 RSI 个人研究**<br>
+我把两张合成曲面轮流当作真值，检查什么时候会凭空添峰、什么时候会漏峰。你可以复算三次读数，再对照我的验收意见，看看为什么我能确认读数吻合，却不能据此批准自动补峰。
+
 ### GEO-RSI · 千帆 GEO 团队研究
 
 我负责改稿决策与研究解读。三页一起改过，AI 引用了其中一句新文案。我决定**保留原稿，把这句话单列为待验证项**。
