@@ -37,6 +37,11 @@
 
 [博客园 · GEO 优化怎么验收？两份回答都引用了新文案，为什么我没把它推到全站](https://www.cnblogs.com/team-agent/p/24103065) · [填写 GEO 改稿评审单](https://ykd0926.github.io/ai-evidence-lab/geo-rsi/acceptance/)
 
+**[实战教程 · GEO 验收实战：4 份回答都引了同两篇报道，能签几次推荐？](https://ykd0926.github.io/ai-evidence-lab/geo-rsi/tutorial/)**
+
+**杨凯迪（Cody） · 推荐验收**<br>
+千帆 GEO 团队整理了历史回答，核对了引文位置和末段建议。作为千帆 GEO 产品负责人，我用其中 4 份回答设计了审核练习。你可以先独立判断，再对照我的逐条批改，看我为什么把“可选”“配合”和“优先推荐”分开记，以及什么证据会让我改判。
+
 - 团队交互案例 · [AI 引用了新句子，功劳就归它吗？](https://iqfgc.com/about/cody/research/geo-rsi/)
 - 团队实测 · [AI 引用了两页官网，为什么还是答不出服务名？](https://www.cnblogs.com/team-agent/p/23978113)
 - 机构署名报告 · [中文生成式 AI 搜索中的品牌推荐与引用关系研究](https://doi.org/10.5281/zenodo.25471936)。这份报告由深圳市千帆共创科技有限公司署名，分析了 DeepSeek、腾讯元宝和 Kimi 的 36 份回答。
